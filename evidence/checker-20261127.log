@@ -1,0 +1,6 @@
+signup_success: CHECKER PASS（thing 10 字 ≤ 20，action_text 4 字 ≤ 6，title 6 字 ≤ 30，body 59 字 ≤ 200，事实逐字一致）
+waitlist_promoted: CHECKER PASS（thing 11 字 ≤ 20，action_text 4 字 ≤ 6，title 6 字 ≤ 30，body 57 字 ≤ 200，事实逐字一致）
+activity_changed: CHECKER PASS（thing 11 字 ≤ 20，action_text 4 字 ≤ 6，title 6 字 ≤ 30，body 91 字 ≤ 200，事实逐字一致）
+start_reminder: CHECKER PASS（thing 12 字 ≤ 20，action_text 4 字 ≤ 6，title 6 字 ≤ 30，body 55 字 ≤ 200，事实逐字一致）
+post_event_survey: CHECKER PASS（thing 10 字 ≤ 20，action_text 4 字 ≤ 6，title 6 字 ≤ 30，body 45 字 ≤ 200，事实逐字一致）
+已生成 5 组调用结果：data/results.json

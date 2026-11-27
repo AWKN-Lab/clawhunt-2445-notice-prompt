@@ -1,0 +1,140 @@
+# notice_templates.yaml — 订阅消息模板定义（示例，模板编号全部虚构）
+# 加载器：src/notice_prompt/loader.py（校验规则见该文件与 README）
+feature_code: ops.copy.notice
+version: v1
+templates:
+  - template_key: TMPL-FICT-0001
+    notice_type: signup_success
+    notice_type_label: 报名成功
+    fields:
+      - key: activity_name
+        type: thing
+        label: 活动名称
+        source: system
+        max_len: 20
+      - key: activity_time
+        type: time
+        label: 活动时间
+        source: system
+        max_len: null
+      - key: location
+        type: thing
+        label: 活动地点
+        source: system
+        max_len: 20
+      - key: tip
+        type: thing
+        label: 温馨提示
+        source: model
+        max_len: 20
+    site_notice:
+      title_max_len: 30
+      body_max_len: 200
+      action_text_max_len: 6
+  - template_key: TMPL-FICT-0002
+    notice_type: waitlist_promoted
+    notice_type_label: 候补转正
+    fields:
+      - key: activity_name
+        type: thing
+        label: 活动名称
+        source: system
+        max_len: 20
+      - key: activity_time
+        type: time
+        label: 活动时间
+        source: system
+        max_len: null
+      - key: location
+        type: thing
+        label: 活动地点
+        source: system
+        max_len: 20
+      - key: tip
+        type: thing
+        label: 温馨提示
+        source: model
+        max_len: 20
+    site_notice:
+      title_max_len: 30
+      body_max_len: 200
+      action_text_max_len: 6
+  - template_key: TMPL-FICT-0003
+    notice_type: activity_changed
+    notice_type_label: 活动变更
+    fields:
+      - key: activity_name
+        type: thing
+        label: 活动名称
+        source: system
+        max_len: 20
+      - key: old_time
+        type: time
+        label: 原活动时间
+        source: system
+        max_len: null
+      - key: new_time
+        type: time
+        label: 新活动时间
+        source: system
+        max_len: null
+      - key: tip
+        type: thing
+        label: 温馨提示
+        source: model
+        max_len: 20
+    site_notice:
+      title_max_len: 30
+      body_max_len: 200
+      action_text_max_len: 6
+  - template_key: TMPL-FICT-0004
+    notice_type: start_reminder
+    notice_type_label: 开始提醒
+    fields:
+      - key: activity_name
+        type: thing
+        label: 活动名称
+        source: system
+        max_len: 20
+      - key: activity_time
+        type: time
+        label: 活动时间
+        source: system
+        max_len: null
+      - key: location
+        type: thing
+        label: 活动地点
+        source: system
+        max_len: 20
+      - key: tip
+        type: thing
+        label: 温馨提示
+        source: model
+        max_len: 20
+    site_notice:
+      title_max_len: 30
+      body_max_len: 200
+      action_text_max_len: 6
+  - template_key: TMPL-FICT-0005
+    notice_type: post_event_survey
+    notice_type_label: 会后问卷
+    fields:
+      - key: activity_name
+        type: thing
+        label: 活动名称
+        source: system
+        max_len: 20
+      - key: survey_deadline
+        type: time
+        label: 问卷截止时间
+        source: system
+        max_len: null
+      - key: tip
+        type: thing
+        label: 温馨提示
+        source: model
+        max_len: 20
+    site_notice:
+      title_max_len: 30
+      body_max_len: 200
+      action_text_max_len: 6

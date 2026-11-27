@@ -1,0 +1,149 @@
+[
+  {
+    "notice_type": "signup_success",
+    "system_input": {
+      "activity_name": "虚构产业对接沙龙第 3 期",
+      "activity_time": "2026-12-05 14:00",
+      "location": "虚构会客厅 A 厅"
+    },
+    "result": {
+      "feature_code": "ops.copy.notice",
+      "template_key": "TMPL-FICT-0001",
+      "notice_type": "signup_success",
+      "status": "ok",
+      "draft_level": "L2",
+      "send": false,
+      "facts": {
+        "activity_name": "虚构产业对接沙龙第 3 期",
+        "activity_time": "2026-12-05 14:00",
+        "location": "虚构会客厅 A 厅"
+      },
+      "prompt_fields": {
+        "tip": "报名成功，请准时参加"
+      },
+      "site_notice": {
+        "title": "报名成功通知",
+        "body": "虚构产业对接沙龙第 3 期报名成功。活动时间2026-12-05 14:00，地点虚构会客厅 A 厅。请凭本通知签到。",
+        "action_text": "查看详情"
+      }
+    }
+  },
+  {
+    "notice_type": "waitlist_promoted",
+    "system_input": {
+      "activity_name": "虚构创业分享会第 7 期",
+      "activity_time": "2026-12-06 10:00",
+      "location": "虚构路演厅 B 厅"
+    },
+    "result": {
+      "feature_code": "ops.copy.notice",
+      "template_key": "TMPL-FICT-0002",
+      "notice_type": "waitlist_promoted",
+      "status": "ok",
+      "draft_level": "L2",
+      "send": false,
+      "facts": {
+        "activity_name": "虚构创业分享会第 7 期",
+        "activity_time": "2026-12-06 10:00",
+        "location": "虚构路演厅 B 厅"
+      },
+      "prompt_fields": {
+        "tip": "候补已转正，请确认参加"
+      },
+      "site_notice": {
+        "title": "候补转正通知",
+        "body": "虚构创业分享会第 7 期候补已转正。活动时间2026-12-06 10:00，地点虚构路演厅 B 厅。请确认参加。",
+        "action_text": "查看座位"
+      }
+    }
+  },
+  {
+    "notice_type": "activity_changed",
+    "system_input": {
+      "activity_name": "虚构会员开放日",
+      "change_items": [
+        "活动时间由 2026-12-06 14:00 调整为 2026-12-06 15:30",
+        "活动地点由虚构会客厅 A 厅调整为虚构路演厅 B 厅"
+      ],
+      "new_time": "2026-12-06 15:30",
+      "old_time": "2026-12-06 14:00"
+    },
+    "result": {
+      "feature_code": "ops.copy.notice",
+      "template_key": "TMPL-FICT-0003",
+      "notice_type": "activity_changed",
+      "status": "ok",
+      "draft_level": "L2",
+      "send": false,
+      "facts": {
+        "activity_name": "虚构会员开放日",
+        "old_time": "2026-12-06 14:00",
+        "new_time": "2026-12-06 15:30"
+      },
+      "prompt_fields": {
+        "tip": "活动信息有变更，请留意"
+      },
+      "site_notice": {
+        "title": "活动变更通知",
+        "body": "虚构会员开放日有变更：活动时间由 2026-12-06 14:00 调整为 2026-12-06 15:30；活动地点由虚构会客厅 A 厅调整为虚构路演厅 B 厅。请以最新通知为准。",
+        "action_text": "查看变更"
+      }
+    }
+  },
+  {
+    "notice_type": "start_reminder",
+    "system_input": {
+      "activity_name": "虚构行业圆桌第 2 期",
+      "activity_time": "2026-12-07 09:30",
+      "location": "虚构会客厅 A 厅"
+    },
+    "result": {
+      "feature_code": "ops.copy.notice",
+      "template_key": "TMPL-FICT-0004",
+      "notice_type": "start_reminder",
+      "status": "ok",
+      "draft_level": "L2",
+      "send": false,
+      "facts": {
+        "activity_name": "虚构行业圆桌第 2 期",
+        "activity_time": "2026-12-07 09:30",
+        "location": "虚构会客厅 A 厅"
+      },
+      "prompt_fields": {
+        "tip": "活动即将开始，请提前到场"
+      },
+      "site_notice": {
+        "title": "活动开始提醒",
+        "body": "虚构行业圆桌第 2 期即将开始。活动时间2026-12-07 09:30，地点虚构会客厅 A 厅。请提前到场。",
+        "action_text": "进入活动"
+      }
+    }
+  },
+  {
+    "notice_type": "post_event_survey",
+    "system_input": {
+      "activity_name": "虚构资源对接会第 5 期",
+      "survey_deadline": "2026-12-10 18:00"
+    },
+    "result": {
+      "feature_code": "ops.copy.notice",
+      "template_key": "TMPL-FICT-0005",
+      "notice_type": "post_event_survey",
+      "status": "ok",
+      "draft_level": "L2",
+      "send": false,
+      "facts": {
+        "activity_name": "虚构资源对接会第 5 期",
+        "survey_deadline": "2026-12-10 18:00"
+      },
+      "prompt_fields": {
+        "tip": "感谢参与，请填写问卷"
+      },
+      "site_notice": {
+        "title": "会后问卷邀请",
+        "body": "虚构资源对接会第 5 期已结束。感谢参与，请在2026-12-10 18:00前填写问卷。",
+        "action_text": "填写问卷"
+      }
+    }
+  }
+]

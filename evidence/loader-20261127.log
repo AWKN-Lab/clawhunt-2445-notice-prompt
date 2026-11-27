@@ -1,0 +1,6 @@
+LOADER CHECK: PASS（5 种模板，feature_code=ops.copy.notice）
+  signup_success: TMPL-FICT-0001，4 个字段
+  waitlist_promoted: TMPL-FICT-0002，4 个字段
+  activity_changed: TMPL-FICT-0003，4 个字段
+  start_reminder: TMPL-FICT-0004，4 个字段
+  post_event_survey: TMPL-FICT-0005，3 个字段
