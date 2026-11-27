@@ -32,4 +32,7 @@
 
 ## 全新克隆验证
 
-- 待全新克隆验证后补。
+- 克隆目录：`~/.cache/clawhunt-tmp/2445-clone-verify`（家目录临时目录，验完已删；未用 /tmp）。
+- 克隆 HEAD：50f6229546012cd5c9c079023b72d28f4c2e0ffa（与远端一致）。
+- 全新克隆后 `bash setup.sh` 实测 SELFTEST: PASS（pytest 68 passed in 0.55s，MUTATION CHECK: PASS，MANIFEST 全 OK；见 2445-clone-verify-20261127.log）。
+- 第二笔提交只改 ACCEPTANCE-EVIDENCE.md 本节与重算的 MANIFEST，本地重跑 SELFTEST: PASS。
